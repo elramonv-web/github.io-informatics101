@@ -1,0 +1,79 @@
+body{
+  background-color: #fcf6bd;
+  font-family: serif;
+}
+h1{
+  text-decoration:underline;
+  text-align:center;
+}
+strong{
+  color:red;
+}
+.centered{
+  text-align: center
+}
+
+.alert-box{
+  background-color:white;
+  color:black;
+  font-weight:bold;
+  border: 3px solid hotpink;
+}
+.box{
+  height: 50px;
+  margin: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.col1{
+  background-color: #ff99c8;
+}
+.col2{
+  background-color: #c8b6ff;
+}
+.col3{
+  background-color: #ccf5ac;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+.magic-button {
+  background-color: #e4c1f9;
+  color: black;
+  border: 4px dotted #fb6f92;
+  padding: 8px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: monospace;
+  transition: all 0.5s ease;
+}
+
+.magic-button:hover {
+  background-color: #dee2ff;
+  transform: scale(0.8);
+}
+img {
+  border: 1px double #ccffe6;
+  border-radius: 8px;
+  padding: 3px;
+}
+.my-work {
+  text-align: center
+}
+
+.work-card {
+  background-color: transparent;
+  border: 5px double #ffe5f2;
+}
+.stylebox{
+  background-color: #feeafa;
+  border: 5px double #b388eb;
+  padding: 15px;
+  border-radius: 10px; 
+}
