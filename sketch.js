@@ -8,7 +8,7 @@ let tailSize = 2;
 let time = 0;
 
 function setup() {
-  createCanvas(600, 400);
+  createCanvas(700, 500);
   colorMode(HSB, 30, 100, 100, 200);
 }
 
